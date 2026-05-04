@@ -1,0 +1,21 @@
+# Jekyll Configuration
+
+title: My Website
+
+description: A modern professional website
+
+# Author information
+name: The Elder JJ
+email: contact@theelderjj.com
+
+# Theme settings
+theme: minima
+
+# Colors
+colors:
+  primary: '#00FF00'  # Green
+  secondary: '#000000'  # Black
+
+# Other Settings
+url: 'https://theelderjj.com'
+baseurl: ''
